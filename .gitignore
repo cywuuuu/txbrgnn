@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.pyc
+
+# Experiment artifacts
+wandb/
+logs/
+logs_single/
+cache/
+pretrain/
+align_dict/
+checkpoints/
+data/
+*.pth
+*.pkl
+*.log
+*.out
+nohup.out
+
+# Editors
+.idea/
+.vscode/
+.history/
+.ipynb_checkpoints/
